@@ -1,0 +1,33 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# Build output (produced by build.ps1 / make-icons.ps1, not tracked)
+/BinTimer.exe
+/BinTimer.exe.config
+/build/
+
+# dist: only the single-file exe is tracked, as the jsDelivr update mirror.
+# The release zip is published as a GitHub Release asset, not committed.
+/dist/*
+!/dist/BinTimer.exe
+!/dist/BinTimer.bin
+
+# Promo artwork (large source files and exported PNGs, kept local)
+/promo/
+
+# Debug and temp files
+*.pdb
+*.mdb
+*.log
+*.tmp
+
+# .NET test build output
+tests/**/bin/
+tests/**/obj/
+
+# Editor / OS junk
+.vs/
+.idea/
+*.user
+*.suo
+Thumbs.db
+desktop.ini
+.DS_Store

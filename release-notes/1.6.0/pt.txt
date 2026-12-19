@@ -1,0 +1,2 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+Adicionados 8 idiomas de interface (japonês, coreano, português, espanhol, francês, italiano, russo); alterne no menu de idioma da barra de título.
